@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Troy Arcelo | Stats Log</title>
+    
+    <link rel="icon" type="image/png" href="Cyberpunk_2077_favicon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.39/dist/lenis.min.js"></script>
+</head>
+<body>
+
+    <!-- Background Elements -->
+    <div class="bg-base"></div>
+    <div class="cyber-grid"></div>
+    <canvas id="particle-canvas"></canvas>
+    <div class="scanlines"></div>
+    <div class="vignette"></div>
+
+    <!-- Navigation -->
+    <nav class="cp-nav">
+        <div class="nav-brand">
+            <span class="sys-icon"><i class="fa-solid fa-network-wired"></i></span>
+            <span class="logo-text">SYS.VER // TROY.ARCELO</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">DB_START</a></li>
+            <li><a href="about.html">CHAR_LORE</a></li>
+            <li><a href="resume.html" class="active">STATS_LOG</a></li>
+            <li><a href="projects.html">ARCHIVE</a></li>
+            <li><a href="contact.html">LINK_REQ</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <div class="page-header">
+            <div class="sys-warning">DATABASE QUERY // BSCPE_STUDENT</div>
+            <h1 class="page-title glitch" data-text="RESUME_LOG">RESUME_LOG</h1>
+        </div>
+
+        <!-- Identity Section -->
+        <div class="cp-resume-section">
+            <h2 class="cp-section-title">
+                <span class="sys-icon">></span> IDENTITY_FILE
+            </h2>
+            <div class="cp-timeline">
+                <div class="cp-timeline-item">
+                    <div class="cp-marker"></div>
+                    <div class="cp-timeline-content cp-data-block">
+                        <h3 class="cp-title-primary">ARCELO, TROY</h3>
+                        <p class="cp-subtitle">A dedicated student of Computer Engineering specializing in app development, game logic, and hardware-software system optimizations.</p>
+                        <ul class="cp-list">
+                            <li><strong>BORN:</strong> January 14, 2007[cite: 11]</li>
+                            <li><strong>LEVEL:</strong> 19 Years Old[cite: 11]</li>
+                            <li><strong>BASE:</strong> Tagbilaran City, Bohol, Philippines[cite: 11]</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Education Section -->
+        <div class="cp-resume-section">
+            <h2 class="cp-section-title">
+                <span class="sys-icon">></span> TRAINING_HISTORY
+            </h2>
+            <div class="cp-timeline">
+                
+                <div class="cp-timeline-item">
+                    <div class="cp-marker"></div>
+                    <div class="cp-timeline-content cp-data-block">
+                        <div class="cp-timeline-header">
+                            <h3 class="cp-title-primary">UNIVERSITY OF BOHOL</h3>
+                            <span class="cp-badge active-badge">STATUS: ONGOING</span>
+                        </div>
+                        <p class="cp-subtitle">BS Computer Engineering[cite: 11]</p>
+                        <ul class="cp-list">
+                            <li>Focusing on advanced algorithms, software architecture, and application design.[cite: 11]</li>
+                            <li>Integrating hardware components with interactive mobile and gaming software.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="cp-timeline-item">
+                    <div class="cp-marker"></div>
+                    <div class="cp-timeline-content cp-data-block">
+                        <div class="cp-timeline-header">
+                            <h3 class="cp-title-primary">VICTORIANO DEGAMO TIROL ADVANCED LEARNING CENTER</h3>
+                            <span class="cp-badge">2013 – 2019</span>
+                        </div>
+                        <p class="cp-subtitle">Early Education Database[cite: 11]</p>
+                        <ul class="cp-list">
+                            <li>Established foundational logic, problem-solving skills, and analytical thinking.[cite: 11]</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Skills Section -->
+        <div class="cp-resume-section">
+            <h2 class="cp-section-title">
+                <span class="sys-icon">></span> CORE_COMPETENCIES
+            </h2>
+            <div class="cp-timeline">
+                <div class="cp-timeline-item">
+                    <div class="cp-marker"></div>
+                    <div class="cp-timeline-content cp-data-block">
+                        <div class="cp-timeline-header">
+                            <h3 class="cp-title-primary">APP & GAME DEV STACK</h3>
+                            <span class="cp-badge">TECHNICAL_SKILLS</span>
+                        </div>
+                        <p class="cp-subtitle">Software Engineering Architecture[cite: 11]</p>
+                        <ul class="cp-list">
+                            <li><strong>Mobile App Dev:</strong> Dart (Flutter), Kotlin (Android), Swift (iOS)</li>
+                            <li><strong>Game Engines & Logic:</strong> C#, C++, Unity Engine[cite: 11]</li>
+                            <li><strong>Web & Systems:</strong> JavaScript, Python, C[cite: 11]</li>
+                            <li>Designing clean, modular, maintainable code architectures across various platforms.[cite: 11]</li>
+                            <li>Building responsive, interactive user interfaces for mobile and gaming ecosystems.[cite: 11]</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Visual Skill Bars -->
+        <div class="cp-skills-grid">
+            <div class="cp-skill-card">
+                <div class="skill-header">
+                    <i class="fa-solid fa-mobile-screen"></i>
+                    <span>MOBILE (FLUTTER/DART)</span>
+                </div>
+                <div class="cp-progress-bar"><div class="cp-progress-fill" style="width: 85%"></div></div>
+            </div>
+            
+            <div class="cp-skill-card">
+                <div class="skill-header">
+                    <i class="fa-solid fa-gamepad"></i>
+                    <span>GAME DEV (C# / C++)</span>
+                </div>
+                <div class="cp-progress-bar"><div class="cp-progress-fill" style="width: 80%"></div></div>
+            </div>
+            
+            <div class="cp-skill-card">
+                <div class="skill-header">
+                    <i class="fa-solid fa-microchip"></i>
+                    <span>LOW-LEVEL (C / PYTHON)</span>
+                </div>
+                <div class="cp-progress-bar"><div class="cp-progress-fill" style="width: 75%"></div></div>
+            </div>
+            
+            <div class="cp-skill-card">
+                <div class="skill-header">
+                    <i class="fa-solid fa-code"></i>
+                    <span>UI / UX DESIGN</span>
+                </div>
+                <div class="cp-progress-bar"><div class="cp-progress-fill" style="width: 90%"></div></div>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
